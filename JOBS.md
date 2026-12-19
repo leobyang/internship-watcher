@@ -1,7 +1,7 @@
 # 🎯 Active Internship Openings
 
 > **Auto-updated by GitHub Actions** • Tracks: Product Management (PM) & Software Engineering (SWE)  
-> **Total Live Openings:** 3,477 (PM: 325 | SWE: 3,152) • *Updated: 2026-12-19 18:05 UTC*  
+> **Total Live Openings:** 3,476 (PM: 325 | SWE: 3,151) • *Updated: 2026-12-19 21:53 UTC*  
 > **Sorted Newest First**: All tables below display the most recently posted openings at the top.  
 > Use `Cmd + F` or `Ctrl + F` to search companies, locations, or keywords.
 
@@ -10,7 +10,7 @@
 - [📊 Regional Summary Table](#-regional-summary)
 - [🔥 Fresh Drops (Latest 30 Roles)](#-fresh-drops-latest-30-roles)
 - [📋 Product Management Internships (325)](#-product-management-internships)
-- [💻 Software Engineering Internships (3,152)](#-software-engineering-internships)
+- [💻 Software Engineering Internships (3,151)](#-software-engineering-internships)
   - [🇺🇸 United States SWE](#-united-states-swe)
   - [🇨🇦 Canada SWE](#-canada-swe)
   - [🇬🇧 United Kingdom SWE](#-united-kingdom-swe)
@@ -23,14 +23,14 @@
 
 | Region | Flag | PM Internships | SWE Internships | Total Live |
 |:---|:---:|:---:|:---:|:---:|
-| United States | 🇺🇸 | 278 | 2,550 | **2,828** |
+| United States | 🇺🇸 | 278 | 2,549 | **2,827** |
 | Canada | 🇨🇦 | 10 | 211 | **221** |
 | United Kingdom | 🇬🇧 | 10 | 178 | **188** |
 | Asia-Pacific (APAC) | 🌏 | 5 | 119 | **124** |
 | Remote | 🌐 | 1 | 2 | **3** |
 | North America (US/CA) | 🇨🇦/🇺🇸 | 6 | 27 | **33** |
 | Other / Unspecified | 📍 | 15 | 65 | **80** |
-| **Grand Total** | 🚀 | **325** | **3,152** | **3,477** |
+| **Grand Total** | 🚀 | **325** | **3,151** | **3,476** |
 
 ---
 
@@ -40,6 +40,7 @@
 
 | Date Posted | Track | Reg | Company | Title | Location | Direct Link |
 |:---:|:---:|:---:|:---|:---|:---|:---:|
+| `2026-12-19` | `SWE` | 🇺🇸 | **Astera Labs** | Signal Integrity Engineer Intern | San Jose, CA | [Apply ↗](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
 | `2026-12-19` | `SWE` | 🇺🇸 | **Exowatt** | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | [Apply ↗](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
 | `2026-12-19` | `SWE` | 🇺🇸 | **Tesla** | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | [Apply ↗](https://www.tesla.com/careers/search/job/293527) |
 | `2026-12-18` | `SWE` | 🇺🇸 | **7-Eleven** | Software Engineer Intern | Irving, TX | [Apply ↗](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) |
@@ -63,7 +64,6 @@
 | `2026-12-18` | `SWE` | 🇺🇸 | **Corsair** | Software Engineering: Ecommerce Platform Intern | Milpitas, CA | [Apply ↗](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
 | `2026-12-18` | `SWE` | 🇺🇸 | **Corsair** | AI Innovation Intern | Milpitas, CA | [Apply ↗](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
 | `2026-12-18` | `SWE` | 🇺🇸 | **Corsair** | Junior Front-End Developer Intern | Milpitas, CA | [Apply ↗](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) |
-| `2026-12-18` | `SWE` | 🇺🇸 | **CSL** | Data Science / Analytics Co-op | King of Prussia, PA | [Apply ↗](https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294684) |
 | `2026-12-18` | `SWE` | 🇺🇸 | **DensityAI** | Technical Intern | Mountain View, CA | [Apply ↗](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
 | `2026-12-18` | `SWE` | 🇺🇸 | **E Ink** | Epaper Display Co-op | Billerica, MA | [Apply ↗](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) |
 | `2026-12-18` | `SWE` | 🇨🇦 | **Eaton** | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | [Apply ↗](https://eaton.eightfold.ai/careers/job/687240420337) |
@@ -411,10 +411,11 @@
 
 ### 🇺🇸 United States SWE
 
-*Openings: 2,550 (Sorted Newest First)*
+*Openings: 2,549 (Sorted Newest First)*
 
 | Date Posted | Company | Title | Location | Direct Link |
 |:---:|:---|:---|:---|:---:|
+| `2026-12-19` | **Astera Labs** | Signal Integrity Engineer Intern | San Jose, CA | [Apply ↗](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
 | `2026-12-19` | **Exowatt** | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | [Apply ↗](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
 | `2026-12-19` | **Tesla** | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | [Apply ↗](https://www.tesla.com/careers/search/job/293527) |
 | `2026-12-18` | **7-Eleven** | Software Engineer Intern | Irving, TX | [Apply ↗](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) |
@@ -434,7 +435,6 @@
 | `2026-12-18` | **Corsair** | Software Engineering: Ecommerce Platform Intern | Milpitas, CA | [Apply ↗](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
 | `2026-12-18` | **Corsair** | AI Innovation Intern | Milpitas, CA | [Apply ↗](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
 | `2026-12-18` | **Corsair** | Junior Front-End Developer Intern | Milpitas, CA | [Apply ↗](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) |
-| `2026-12-18` | **CSL** | Data Science / Analytics Co-op | King of Prussia, PA | [Apply ↗](https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294684) |
 | `2026-12-18` | **DensityAI** | Technical Intern | Mountain View, CA | [Apply ↗](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
 | `2026-12-18` | **E Ink** | Epaper Display Co-op | Billerica, MA | [Apply ↗](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) |
 | `2026-12-18` | **EPRI** | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | [Apply ↗](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
@@ -821,7 +821,6 @@
 | `2026-12-07` | **MerQube** | Financial Engineering Intern | NYC | [Apply ↗](https://job-boards.greenhouse.io/merqube/jobs/4734604006) |
 | `2026-12-07` | **Microsoft** | Software Engineer Intern - CoreAI | SF, Redmond, WA, NYC | [Apply ↗](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | `2026-12-07` | **Nebo** | Full Stack Engineer Intern | Atlanta, GA | [Apply ↗](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) |
-| `2026-12-07` | **OCLC** | Software Engineer Intern | Dublin, OH | [Apply ↗](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985) |
 | `2026-12-07` | **Parspec** | Application Engineer Intern | Hybrid - San Mateo, California | [Apply ↗](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244) |
 | `2026-12-07` | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | [Apply ↗](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | `2026-12-07` | **RAVE Aerospace** | Software Engineering Intern | Brea, CA | [Apply ↗](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply) |

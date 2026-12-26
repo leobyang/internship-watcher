@@ -1,7 +1,7 @@
 # 🎯 Active Internship Openings
 
 > **Auto-updated by GitHub Actions** • Tracks: Product Management (PM) & Software Engineering (SWE)  
-> **Total Live Openings:** 3,559 (PM: 336 | SWE: 3,223) • *Updated: 2026-12-25 22:28 UTC*  
+> **Total Live Openings:** 3,559 (PM: 337 | SWE: 3,222) • *Updated: 2026-12-26 02:45 UTC*  
 > **Sorted Newest First**: All tables below display the most recently posted openings at the top.  
 > Use `Cmd + F` or `Ctrl + F` to search companies, locations, or keywords.
 
@@ -9,8 +9,8 @@
 
 - [📊 Regional Summary Table](#-regional-summary)
 - [🔥 Fresh Drops (Latest 30 Roles)](#-fresh-drops-latest-30-roles)
-- [📋 Product Management Internships (336)](#-product-management-internships)
-- [💻 Software Engineering Internships (3,223)](#-software-engineering-internships)
+- [📋 Product Management Internships (337)](#-product-management-internships)
+- [💻 Software Engineering Internships (3,222)](#-software-engineering-internships)
   - [🇺🇸 United States SWE](#-united-states-swe)
   - [🇨🇦 Canada SWE](#-canada-swe)
   - [🇬🇧 United Kingdom SWE](#-united-kingdom-swe)
@@ -23,14 +23,14 @@
 
 | Region | Flag | PM Internships | SWE Internships | Total Live |
 |:---|:---:|:---:|:---:|:---:|
-| United States | 🇺🇸 | 289 | 2,608 | **2,897** |
+| United States | 🇺🇸 | 290 | 2,608 | **2,898** |
 | Canada | 🇨🇦 | 13 | 209 | **222** |
-| United Kingdom | 🇬🇧 | 10 | 193 | **203** |
+| United Kingdom | 🇬🇧 | 10 | 192 | **202** |
 | Asia-Pacific (APAC) | 🌏 | 5 | 118 | **123** |
 | Remote | 🌐 | 1 | 2 | **3** |
 | North America (US/CA) | 🇨🇦/🇺🇸 | 6 | 27 | **33** |
 | Other / Unspecified | 📍 | 12 | 66 | **78** |
-| **Grand Total** | 🚀 | **336** | **3,223** | **3,559** |
+| **Grand Total** | 🚀 | **337** | **3,222** | **3,559** |
 
 ---
 
@@ -42,6 +42,7 @@
 |:---:|:---:|:---:|:---|:---|:---|:---:|
 | `2026-12-25` | `SWE` | 🇺🇸 | **Airborne Maintenance and Engineering Services** | Software Engineer Intern | Wilmington, OH | [Apply ↗](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
 | `2026-12-25` | `SWE` | 🇺🇸 | **Areté Associates** | Science & Software Development Intern | Falls Church, VA | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368) |
+| `2026-12-25` | `SWE` | 🇺🇸 | **Astera Labs** | Applications Engineer Intern - Custom Silicon | San Jose, CA | [Apply ↗](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) |
 | `2026-12-25` | `SWE` | 🇨🇦 | **Autodesk** | Software Developer Intern | Toronto, ON, Canada | [Apply ↗](https://autodesk.eightfold.ai/careers/job/1443153772173) |
 | `2026-12-25` | `PM` | 🇨🇦 | **Autodesk** | Product Management Intern - Manufacturing | Toronto, ON, Canada | [Apply ↗](https://autodesk.eightfold.ai/careers/job/1443154162149) |
 | `2026-12-25` | `SWE` | 🇬🇧 | **Autodesk** | Software Engineer Intern - Time Tracking | Birmingham, UK | [Apply ↗](https://autodesk.eightfold.ai/careers/job/1443153846546) |
@@ -69,13 +70,12 @@
 | `2026-12-25` | `SWE` | 🇺🇸 | **Harmonic** | Software Engineer Intern | San Jose, CA | [Apply ↗](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188) |
 | `2026-12-25` | `SWE` | 🇺🇸 | **Hendrickson** | Machine Learning Co-op | Canton, OH | [Apply ↗](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106) |
 | `2026-12-25` | `SWE` | 🇺🇸 | **Hendrickson** | Artificial Intelligence Engineering Intern Co-op | Woodridge, IL | [Apply ↗](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906) |
-| `2026-12-25` | `SWE` | 🇺🇸 | **Hendrickson** | Machine Learning Co-op - Spring 2027 | Canton, OH | [Apply ↗](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406) |
 
 ---
 
 ## 📋 Product Management Internships
 
-*Total PM Openings: 336 (Sorted Newest First)*
+*Total PM Openings: 337 (Sorted Newest First)*
 
 | Date Posted | Region | Company | Title | Location | Direct Link |
 |:---:|:---:|:---|:---|:---|:---:|
@@ -143,6 +143,7 @@
 | `2026-12-09` | 🇺🇸 | **Seaman Corporation** | Product Management & Pricing Intern | Wooster, OH | [Apply ↗](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207) |
 | `2026-12-09` | 🇺🇸 | **Smartsheet** | Product Management Intern - Vsactual Team | Bellevue, WA | [Apply ↗](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
 | `2026-12-08` | 🇺🇸 | **FieldPulse** | AI Product Manager Intern | Dallas, TX | [Apply ↗](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
+| `2026-12-08` | 🇺🇸 | **Klein Tools** | Product Management Intern | Mansfield, TX | [Apply ↗](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549) |
 | `2026-12-08` | 🇺🇸 | **RAVE Aerospace** | Product Management Intern | Brea, CA | [Apply ↗](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) |
 | `2026-12-07` | 🇺🇸 | **CoStar Group** | Product Intern | Richmond, VA | [Apply ↗](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1) |
 | `2026-12-04` | 🇺🇸 | **iHeartMedia** | Digital Product Management Intern | NYC | [Apply ↗](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) |
@@ -428,6 +429,7 @@
 |:---:|:---|:---|:---|:---:|
 | `2026-12-25` | **Airborne Maintenance and Engineering Services** | Software Engineer Intern | Wilmington, OH | [Apply ↗](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
 | `2026-12-25` | **Areté Associates** | Science & Software Development Intern | Falls Church, VA | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368) |
+| `2026-12-25` | **Astera Labs** | Applications Engineer Intern - Custom Silicon | San Jose, CA | [Apply ↗](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) |
 | `2026-12-25` | **BetaNXT** | Product Engineering Intern | Cary, NC | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99) |
 | `2026-12-25` | **Brady** | Software Development Intern | Milwaukee, WI | [Apply ↗](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506) |
 | `2026-12-25` | **Brady** | Embedded Firmware Engineer Intern | Lexington, KY | [Apply ↗](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806) |
@@ -1394,7 +1396,6 @@
 | `2026-11-18` | **State Street** | AI Engineering Intern - Full-time Internship (Jan - June 2027) | Cambridge, Massachusetts | [Apply ↗](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) |
 | `2026-11-18` | **State Street** | Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | Burlington Massachusetts | [Apply ↗](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) |
 | `2026-11-18` | **State Street** | Agentic AI Engineer Intern | Quincy, MA, Burlington, MA | [Apply ↗](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) |
-| `2026-11-18` | **State Street** | AI Engineer Intern | Cambridge, MA | [Apply ↗](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) |
 | `2026-11-18` | **The Aerospace Corporation** | Software Tools and Assurance Intern | El Segundo, CA | [Apply ↗](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) |
 | `2026-11-18` | **Truveta** | Software Engineer Intern | Seattle, WA | [Apply ↗](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
 | `2026-11-18` | **Zoox** | Contract Student Worker - Data Scientist (20 hrs wk) | Foster City, CA | [Apply ↗](https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483) |
@@ -3253,7 +3254,7 @@
 
 ### 🇬🇧 United Kingdom SWE
 
-*Openings: 193 (Sorted Newest First)*
+*Openings: 192 (Sorted Newest First)*
 
 | Date Posted | Company | Title | Location | Direct Link |
 |:---:|:---|:---|:---|:---:|
@@ -3435,7 +3436,6 @@
 | `2026-08-03` | **Samsara** | Software Engineering Internship - London | London - UK2 | [Apply ↗](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
 | `2026-08-03` | **Samsara** | Software Engineering Intern | London, UK | [Apply ↗](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
 | `2026-07-30` | **Helsing** | AI Research Intern - 3D Computer Vision | London, UK, Paris, France, Berlin, Germany, Sant Cugat del Vallès, Barcelona, Spain, Munich, Germany | [Apply ↗](https://helsing.ai/jobs/4941957101?gh_jid=4941957101) |
-| `2026-07-30` | **Helsing** | AI Research Intern - 3D Computer Vision - Spatial Intelligence Team | London, UK, Barcelona, Spain, Paris, France, Berlin, Germany, Munich, Germany | [Apply ↗](https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true) |
 | `2026-07-23` | **G-Research** | Machine Learning Research Intern | London, UK | [Apply ↗](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Research-Internship_R3682) |
 | `2026-07-23` | **G-Research** | Data Science Intern | London, UK | [Apply ↗](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679) |
 | `2026-07-21` | **Conveo.ai** | Engineer Intern | London, UK, Antwerp, Belgium | [Apply ↗](https://jobs.ashbyhq.com/conveo/00915c85-373b-4094-b17e-1dca197e644f/application?embed=true) |

@@ -1,7 +1,7 @@
 # 🎯 Active Internship Openings
 
 > **Auto-updated by GitHub Actions** • Tracks: Product Management (PM) & Software Engineering (SWE)  
-> **Total Live Openings:** 3,559 (PM: 337 | SWE: 3,222) • *Updated: 2026-12-26 02:45 UTC*  
+> **Total Live Openings:** 3,558 (PM: 338 | SWE: 3,220) • *Updated: 2026-12-26 09:25 UTC*  
 > **Sorted Newest First**: All tables below display the most recently posted openings at the top.  
 > Use `Cmd + F` or `Ctrl + F` to search companies, locations, or keywords.
 
@@ -9,8 +9,8 @@
 
 - [📊 Regional Summary Table](#-regional-summary)
 - [🔥 Fresh Drops (Latest 30 Roles)](#-fresh-drops-latest-30-roles)
-- [📋 Product Management Internships (337)](#-product-management-internships)
-- [💻 Software Engineering Internships (3,222)](#-software-engineering-internships)
+- [📋 Product Management Internships (338)](#-product-management-internships)
+- [💻 Software Engineering Internships (3,220)](#-software-engineering-internships)
   - [🇺🇸 United States SWE](#-united-states-swe)
   - [🇨🇦 Canada SWE](#-canada-swe)
   - [🇬🇧 United Kingdom SWE](#-united-kingdom-swe)
@@ -23,14 +23,14 @@
 
 | Region | Flag | PM Internships | SWE Internships | Total Live |
 |:---|:---:|:---:|:---:|:---:|
-| United States | 🇺🇸 | 290 | 2,608 | **2,898** |
+| United States | 🇺🇸 | 291 | 2,606 | **2,897** |
 | Canada | 🇨🇦 | 13 | 209 | **222** |
 | United Kingdom | 🇬🇧 | 10 | 192 | **202** |
 | Asia-Pacific (APAC) | 🌏 | 5 | 118 | **123** |
 | Remote | 🌐 | 1 | 2 | **3** |
 | North America (US/CA) | 🇨🇦/🇺🇸 | 6 | 27 | **33** |
 | Other / Unspecified | 📍 | 12 | 66 | **78** |
-| **Grand Total** | 🚀 | **337** | **3,222** | **3,559** |
+| **Grand Total** | 🚀 | **338** | **3,220** | **3,558** |
 
 ---
 
@@ -75,7 +75,7 @@
 
 ## 📋 Product Management Internships
 
-*Total PM Openings: 337 (Sorted Newest First)*
+*Total PM Openings: 338 (Sorted Newest First)*
 
 | Date Posted | Region | Company | Title | Location | Direct Link |
 |:---:|:---:|:---|:---|:---|:---:|
@@ -340,6 +340,7 @@
 | `2026-09-28` | 🇺🇸 | **UL Solutions** | Product Management Intern | Northbrook, IL, Chicago, IL | [Apply ↗](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10625) |
 | `2026-09-28` | 🇺🇸 | **UL Solutions** | 2027 Summer Intern: Product Management Intern | Northbrook, IL, United States / Chicago, IL, United States | [Apply ↗](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10625) |
 | `2026-09-24` | 🇺🇸 | **Tradeweb** | Market Data Product Management Intern | NYC | [Apply ↗](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301932) |
+| `2026-09-24` | 🇺🇸 | **Tradeweb** | Summer 2027 Data Product Manager Internship | New York, NY, United States | [Apply ↗](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301932) |
 | `2026-09-24` | 🇺🇸 | **Tradeweb** | Digital Assets Intern | NYC | [Apply ↗](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301930) |
 | `2026-09-23` | 🇺🇸 | **Colgate-Palmolive** | Digital Product Management Intern | Overland Park, KS | [Apply ↗](https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors) |
 | `2026-09-23` | 🇺🇸 | **Keenfinity** | Product Development Co-op | Fairport, NY | [Apply ↗](https://jobs.smartrecruiters.com/Keenfinity/744000151396749) |
@@ -423,7 +424,7 @@
 
 ### 🇺🇸 United States SWE
 
-*Openings: 2,608 (Sorted Newest First)*
+*Openings: 2,606 (Sorted Newest First)*
 
 | Date Posted | Company | Title | Location | Direct Link |
 |:---:|:---|:---|:---|:---:|
@@ -480,7 +481,6 @@
 | `2026-12-25` | **Lockheed Martin** | AI Software Engineer Intern - Enterprise Business Services | Atlanta, GA | [Apply ↗](https://lockheedmartin.eightfold.ai/careers/job/996478497993) |
 | `2026-12-25` | **Lockheed Martin** | Cyber Software Engineer Intern - Space | Herndon, VA | [Apply ↗](https://lockheedmartin.eightfold.ai/careers/job/996477642584) |
 | `2026-12-25` | **Lockheed Martin** | Research Engineer Intern - Technical, Advanced Technology Labs | Eagan, MN | [Apply ↗](https://lockheedmartin.eightfold.ai/careers/job/996477473620) |
-| `2026-12-25` | **Lockheed Martin** | Software Engineer Intern - Simulation, RMS Core | Orlando, FL | [Apply ↗](https://lockheedmartin.eightfold.ai/careers/job/996478289395) |
 | `2026-12-25` | **Lockheed Martin** | Engineering Intern - RMS Core | Mt Laurel Township, NJ | [Apply ↗](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
 | `2026-12-25` | **Lockheed Martin** | Software Intern - Technical, RMS Sikorsky Core | Jupiter, FL | [Apply ↗](https://lockheedmartin.eightfold.ai/careers/job/996478410895) |
 | `2026-12-25` | **Lockheed Martin** | Software Engineer Intern - Technical, Space | Herndon, VA | [Apply ↗](https://lockheedmartin.eightfold.ai/careers/job/996477645556) |
@@ -662,7 +662,6 @@
 | `2026-12-18` | **Rubrik** | Software Engineering Intern, Summer 2027 | Palo Alto, CA | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
 | `2026-12-18` | **Rubrik** | Software Engineer Intern - Summer 2027 | Palo Alto, CA | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
 | `2026-12-18` | **Sherwin-Williams** | 2027 Summer Engineering Co-Op - Moline, IL | Moline, IL, United States | [Apply ↗](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625167) |
-| `2026-12-18` | **Synopsys** | S&A Mechanical Intern | Canonsburg, PA | [Apply ↗](https://synopsys.avature.net/careers/JobDetail/20122) |
 | `2026-12-18` | **Tanium** | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | [Apply ↗](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
 | `2026-12-18` | **Tanium** | AI Data Scientist Intern | Emeryville, CA, Durham, NC | [Apply ↗](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
 | `2026-12-18` | **Teknor Apex Company** | Analytics Engineer Co-op | Pawtucket, RI | [Apply ↗](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) |
@@ -1562,7 +1561,6 @@
 | `2026-11-09` | **Illumio** | Engineering Intern, SRE | Sunnyvale, California - HQ | [Apply ↗](https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e) |
 | `2026-11-09` | **Jane Street** | Formal Methods Research and Development Intern | NYC | [Apply ↗](https://www.janestreet.com/join-jane-street/apply/8927083002?gh_jid=8927083002) |
 | `2026-11-09` | **Keysight Technologies** | Embedded Software Engineer Intern | Cambridge, MA | [Apply ↗](https://jobs.keysight.com/jobs/55093?icims=1&lang=en-us) |
-| `2026-11-09` | **Lila Sciences** | Applied AI Platform Engineer Co-op | SF | [Apply ↗](https://job-boards.greenhouse.io/lilasciences/jobs/4472540009) |
 | `2026-11-09` | **Microchip Technology** | Device Engineer Intern | San Jose, CA | [Apply ↗](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---Fortune-Dr-Micrel-HDQ/Intern---Device-Engineer_R4398-26) |
 | `2026-11-09` | **Pivotal Aero** | Software Engineering Intern | Palo Alto, CA | [Apply ↗](https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4/apply) |
 | `2026-11-09` | **Ryan** | Application Development Intern - Application Development | Burlington, VT | [Apply ↗](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Burlington/Summer-2027-Intern--Application-Development_R0020810-1) |
@@ -2635,6 +2633,7 @@
 | `2026-09-01` | **Stripe** | Software Engineer Intern - Summer or Winter | Seattle, WA, SF, NYC | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8128745) |
 | `2026-09-01` | **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8128745) |
 | `2026-09-01` | **Teledyne** | Software Engineer Intern | Huntsville, AL | [Apply ↗](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667) |
+| `2026-09-01` | **Texas Instruments** | Software Intern - Summer 2027 | Pella, IA, United States / Urbandale, IA, United States | [Apply ↗](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253299) |
 | `2026-09-01` | **Vanguard** | Application Development Intern | Dallas, TX | [Apply ↗](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Application-Development---TX-_181846) |
 | `2026-09-01` | **Vermeer** | Embedded Software Engineer Intern | Pella, IA | [Apply ↗](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165) |
 | `2026-09-01` | **Western & Southern Financial Group** | Artificial Intelligence Developer Intern | Cincinnati, OH | [Apply ↗](https://careers-westernsouthern.icims.com/jobs/25211/job?mobile=true&needsRedirect=false) |

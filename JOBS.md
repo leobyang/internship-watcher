@@ -1,7 +1,7 @@
 # 🎯 Active Internship Openings
 
 > **Auto-updated by GitHub Actions** • Tracks: Product Management (PM) & Software Engineering (SWE)  
-> **Total Live Openings:** 3,722 (PM: 348 | SWE: 3,374) • *Updated: 2026-12-27 19:25 UTC*  
+> **Total Live Openings:** 3,722 (PM: 348 | SWE: 3,374) • *Updated: 2026-12-27 23:29 UTC*  
 > **Sorted Newest First**: All tables below display the most recently posted openings at the top.  
 > Use `Cmd + F` or `Ctrl + F` to search companies, locations, or keywords.
 

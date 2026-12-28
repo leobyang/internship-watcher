@@ -1,7 +1,7 @@
 # 🎯 Active Internship Openings
 
 > **Auto-updated by GitHub Actions** • Tracks: Product Management (PM) & Software Engineering (SWE)  
-> **Total Live Openings:** 3,722 (PM: 348 | SWE: 3,374) • *Updated: 2026-12-27 23:29 UTC*  
+> **Total Live Openings:** 3,731 (PM: 348 | SWE: 3,383) • *Updated: 2026-12-28 04:44 UTC*  
 > **Sorted Newest First**: All tables below display the most recently posted openings at the top.  
 > Use `Cmd + F` or `Ctrl + F` to search companies, locations, or keywords.
 
@@ -10,7 +10,7 @@
 - [📊 Regional Summary Table](#-regional-summary)
 - [🔥 Fresh Drops (Latest 30 Roles)](#-fresh-drops-latest-30-roles)
 - [📋 Product Management Internships (348)](#-product-management-internships)
-- [💻 Software Engineering Internships (3,374)](#-software-engineering-internships)
+- [💻 Software Engineering Internships (3,383)](#-software-engineering-internships)
   - [🇺🇸 United States SWE](#-united-states-swe)
   - [🇨🇦 Canada SWE](#-canada-swe)
   - [🇬🇧 United Kingdom SWE](#-united-kingdom-swe)
@@ -23,14 +23,14 @@
 
 | Region | Flag | PM Internships | SWE Internships | Total Live |
 |:---|:---:|:---:|:---:|:---:|
-| United States | 🇺🇸 | 299 | 2,731 | **3,030** |
+| United States | 🇺🇸 | 299 | 2,740 | **3,039** |
 | Canada | 🇨🇦 | 12 | 230 | **242** |
 | United Kingdom | 🇬🇧 | 13 | 201 | **214** |
 | Asia-Pacific (APAC) | 🌏 | 5 | 117 | **122** |
 | Remote | 🌐 | 1 | 2 | **3** |
 | North America (US/CA) | 🇨🇦/🇺🇸 | 6 | 27 | **33** |
 | Other / Unspecified | 📍 | 12 | 66 | **78** |
-| **Grand Total** | 🚀 | **348** | **3,374** | **3,722** |
+| **Grand Total** | 🚀 | **348** | **3,383** | **3,731** |
 
 ---
 
@@ -40,11 +40,20 @@
 
 | Date Posted | Track | Reg | Company | Title | Location | Direct Link |
 |:---:|:---:|:---:|:---|:---|:---|:---:|
+| `2026-12-28` | `SWE` | 🇺🇸 | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
 | `2026-12-27` | `SWE` | 🇺🇸 | **American Industrial Transport** | Software Development & Quality Assurance Intern | St Charles, MO | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
+| `2026-12-27` | `SWE` | 🇺🇸 | **Beech-Nut Nutrition Company** | Engineering Co-op | Amsterdam, NY | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
+| `2026-12-27` | `SWE` | 🇺🇸 | **Boston Public Health Commission** | AI Engineer Intern | Boston, MA | [Apply ↗](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
 | `2026-12-27` | `PM` | 🇺🇸 | **CLEAR** | Product Intern - Travel | NYC | [Apply ↗](https://job-boards.greenhouse.io/clear/jobs/8507148) |
 | `2026-12-27` | `PM` | 🇺🇸 | **CLEAR** | Product Intern | NYC | [Apply ↗](https://job-boards.greenhouse.io/clear/jobs/8507034) |
 | `2026-12-27` | `SWE` | 🇺🇸 | **CLEAR** | Engineering Intern | NYC | [Apply ↗](https://job-boards.greenhouse.io/clear/jobs/8501848) |
 | `2026-12-27` | `SWE` | 🇺🇸 | **Data Device Corporation** | Software Engineer Intern - Software | Poway, CA | [Apply ↗](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) |
+| `2026-12-27` | `SWE` | 🇺🇸 | **HORIBA** | Technical Intern | United States | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) |
+| `2026-12-27` | `SWE` | 🇺🇸 | **OceanFirst Bank** | Data and Engineering Intern - Data and Engineering | Red Bank, NJ | [Apply ↗](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) |
+| `2026-12-27` | `SWE` | 🇺🇸 | **Plymouth Rock Assurance** | Data Science Intern | Boston, MA | [Apply ↗](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200) |
+| `2026-12-27` | `SWE` | 🇺🇸 | **RouteOne** | Software Engineer Intern - Java | Farmington Hills, MI | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1) |
+| `2026-12-27` | `SWE` | 🇺🇸 | **RouteOne** | Software Engineer Intern | Farmington Hills, MI | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
+| `2026-12-27` | `SWE` | 🇺🇸 | **Simmonds Precision Products** | Software Engineer Co-op | Vergennes, VT | [Apply ↗](https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406) |
 | `2026-12-26` | `SWE` | 🇺🇸 | **ACS Technologies** | Software Engineer Intern | Florence, SC, South Carolina, Greenville, SC | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
 | `2026-12-26` | `SWE` | 🇺🇸 | **Advanced Assembly Products** | AI & Automation Engineer Intern | Van Buren Twp, MI | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
 | `2026-12-26` | `SWE` | 🇺🇸 | **Air Transport Services Group** | Data Analytics AI Intern | Wilmington, OH | [Apply ↗](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685) |
@@ -61,15 +70,6 @@
 | `2026-12-26` | `SWE` | 🇨🇦 | **Canadian National Railway** | Onboard and Network Developer Intern | Canada | [Apply ↗](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) |
 | `2026-12-26` | `SWE` | 🇨🇦 | **Canadian National Railway** | Advanced Technology Engineering Intern | Canada | [Apply ↗](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217617/?ats=successfactors) |
 | `2026-12-26` | `SWE` | 🇨🇦 | **Canadian National Railway** | Engineering Intern | Canada | [Apply ↗](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **Capcom** | Data Science & Business Analytics Intern | SF | [Apply ↗](https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **Chartway Credit Union** | Data Engineering Intern | Virginia Beach, VA | [Apply ↗](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **Chartway Credit Union** | Core Developer Intern - Core Developer | Virginia Beach, VA | [Apply ↗](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **Chiesi** | Data Science & Analytics Intern | Boston, MA | [Apply ↗](https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **Constellis** | AI Engineering Intern | Remote in USA, Herndon, VA | [Apply ↗](https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **CRH** | Data Engineering Intern | Atlanta, GA | [Apply ↗](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **Cuyahoga Community College** | Computer Science Intern | Parma, OH | [Apply ↗](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **Design Ready Controls** | Software Developer Intern | Brooklyn Park, MN | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715) |
-| `2026-12-26` | `SWE` | 🇺🇸 | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66) |
 
 ---
 
@@ -434,13 +434,22 @@
 
 ### 🇺🇸 United States SWE
 
-*Openings: 2,731 (Sorted Newest First)*
+*Openings: 2,740 (Sorted Newest First)*
 
 | Date Posted | Company | Title | Location | Direct Link |
 |:---:|:---|:---|:---|:---:|
+| `2026-12-28` | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
 | `2026-12-27` | **American Industrial Transport** | Software Development & Quality Assurance Intern | St Charles, MO | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
+| `2026-12-27` | **Beech-Nut Nutrition Company** | Engineering Co-op | Amsterdam, NY | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
+| `2026-12-27` | **Boston Public Health Commission** | AI Engineer Intern | Boston, MA | [Apply ↗](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
 | `2026-12-27` | **CLEAR** | Engineering Intern | NYC | [Apply ↗](https://job-boards.greenhouse.io/clear/jobs/8501848) |
 | `2026-12-27` | **Data Device Corporation** | Software Engineer Intern - Software | Poway, CA | [Apply ↗](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) |
+| `2026-12-27` | **HORIBA** | Technical Intern | United States | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) |
+| `2026-12-27` | **OceanFirst Bank** | Data and Engineering Intern - Data and Engineering | Red Bank, NJ | [Apply ↗](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) |
+| `2026-12-27` | **Plymouth Rock Assurance** | Data Science Intern | Boston, MA | [Apply ↗](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200) |
+| `2026-12-27` | **RouteOne** | Software Engineer Intern - Java | Farmington Hills, MI | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1) |
+| `2026-12-27` | **RouteOne** | Software Engineer Intern | Farmington Hills, MI | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
+| `2026-12-27` | **Simmonds Precision Products** | Software Engineer Co-op | Vergennes, VT | [Apply ↗](https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406) |
 | `2026-12-26` | **ACS Technologies** | Software Engineer Intern | Florence, SC, South Carolina, Greenville, SC | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
 | `2026-12-26` | **Advanced Assembly Products** | AI & Automation Engineer Intern | Van Buren Twp, MI | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
 | `2026-12-26` | **Air Transport Services Group** | Data Analytics AI Intern | Wilmington, OH | [Apply ↗](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685) |

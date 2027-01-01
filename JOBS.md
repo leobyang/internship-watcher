@@ -1,7 +1,7 @@
 # 🎯 Active Internship Openings
 
 > **Auto-updated by GitHub Actions** • Tracks: Product Management (PM) & Software Engineering (SWE)  
-> **Total Live Openings:** 3,748 (PM: 350 | SWE: 3,398) • *Updated: 2026-12-31 21:46 UTC*  
+> **Total Live Openings:** 3,749 (PM: 350 | SWE: 3,399) • *Updated: 2027-01-01 02:26 UTC*  
 > **Sorted Newest First**: All tables below display the most recently posted openings at the top.  
 > Use `Cmd + F` or `Ctrl + F` to search companies, locations, or keywords.
 
@@ -10,7 +10,7 @@
 - [📊 Regional Summary Table](#-regional-summary)
 - [🔥 Fresh Drops (Latest 30 Roles)](#-fresh-drops-latest-30-roles)
 - [📋 Product Management Internships (350)](#-product-management-internships)
-- [💻 Software Engineering Internships (3,398)](#-software-engineering-internships)
+- [💻 Software Engineering Internships (3,399)](#-software-engineering-internships)
   - [🇺🇸 United States SWE](#-united-states-swe)
   - [🇨🇦 Canada SWE](#-canada-swe)
   - [🇬🇧 United Kingdom SWE](#-united-kingdom-swe)
@@ -23,14 +23,14 @@
 
 | Region | Flag | PM Internships | SWE Internships | Total Live |
 |:---|:---:|:---:|:---:|:---:|
-| United States | 🇺🇸 | 299 | 2,747 | **3,046** |
+| United States | 🇺🇸 | 299 | 2,748 | **3,047** |
 | Canada | 🇨🇦 | 14 | 246 | **260** |
 | United Kingdom | 🇬🇧 | 13 | 198 | **211** |
 | Asia-Pacific (APAC) | 🌏 | 5 | 112 | **117** |
 | Remote | 🌐 | 1 | 2 | **3** |
 | North America (US/CA) | 🇨🇦/🇺🇸 | 6 | 27 | **33** |
 | Other / Unspecified | 📍 | 12 | 66 | **78** |
-| **Grand Total** | 🚀 | **350** | **3,398** | **3,748** |
+| **Grand Total** | 🚀 | **350** | **3,399** | **3,749** |
 
 ---
 
@@ -40,6 +40,7 @@
 
 | Date Posted | Track | Reg | Company | Title | Location | Direct Link |
 |:---:|:---:|:---:|:---|:---|:---|:---:|
+| `2027-01-01` | `SWE` | 🇺🇸 | **Stuller** | Design Technologist Intern | Lafayette, LA | [Apply ↗](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | `2026-12-31` | `SWE` | 🇺🇸 | **Boston Dynamics** | Systems Test Engineer Co-op | Waltham, MA | [Apply ↗](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565) |
 | `2026-12-31` | `SWE` | 🇺🇸 | **CNH Industrial** | Firmware Software Intern | Oak Brook, IL | [Apply ↗](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) |
 | `2026-12-31` | `SWE` | 🇨🇦 | **CNH Industrial** | Geomatics Engineer Intern | Calgary, AB, Canada | [Apply ↗](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors) |
@@ -69,7 +70,6 @@
 | `2026-12-30` | `SWE` | 🇺🇸 | **Kinetic Vision** | Web and Cloud Co-op | Cincinnati, OH | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1) |
 | `2026-12-30` | `SWE` | 🇺🇸 | **Kinetic Vision** | Interactive Applications Development Co-op | Cincinnati, OH | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1) |
 | `2026-12-30` | `SWE` | 🇺🇸 | **MITRE** | Generative and Agentic AI Intern | McLean, VA, Bedford, MA | [Apply ↗](https://careers.mitre.org/us/en/job/R117796) |
-| `2026-12-30` | `SWE` | 🇺🇸 | **MITRE** | Data Science Intern | McLean, VA | [Apply ↗](https://careers.mitre.org/us/en/job/R118209) |
 
 ---
 
@@ -436,10 +436,11 @@
 
 ### 🇺🇸 United States SWE
 
-*Openings: 2,747 (Sorted Newest First)*
+*Openings: 2,748 (Sorted Newest First)*
 
 | Date Posted | Company | Title | Location | Direct Link |
 |:---:|:---|:---|:---|:---:|
+| `2027-01-01` | **Stuller** | Design Technologist Intern | Lafayette, LA | [Apply ↗](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | `2026-12-31` | **Boston Dynamics** | Systems Test Engineer Co-op | Waltham, MA | [Apply ↗](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565) |
 | `2026-12-31` | **CNH Industrial** | Firmware Software Intern | Oak Brook, IL | [Apply ↗](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) |
 | `2026-12-31` | **Empower** | Data Scientist Intern | Greenwood Village, CO | [Apply ↗](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
@@ -1185,6 +1186,7 @@
 | `2026-12-04` | **General Motors** | AI Acceleration Engineering Intern | Warren, MI | [Apply ↗](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048) |
 | `2026-12-04` | **Honeywell** | Data Engineer Intern - Data Engineering | Atlanta, GA | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289) |
 | `2026-12-04` | **Honeywell** | Full Stack Data Engineer Co-op | Atlanta, GA | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) |
+| `2026-12-04` | **Honeywell** | Data Science Engineer PhD Co-op | Atlanta, GA | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328) |
 | `2026-12-04` | **Integration Innovation (i3)** | Software Engineering Intern | Huntsville, AL | [Apply ↗](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
 | `2026-12-04` | **Keysight Technologies** | Machine Learning Engineer Intern | Santa Rosa, CA | [Apply ↗](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us) |
 | `2026-12-04` | **KLA** | Systems Engineering Intern | Milpitas, CA | [Apply ↗](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2) |
@@ -1471,7 +1473,6 @@
 | `2026-11-20` | **Centralized Supply Chain Services** | Engineering Intern | Lenexa, KS | [Apply ↗](https://recruiting2.ultipro.com/INF1006CSCSV/JobBoard/cfbf4143-cfd9-45da-b8f8-e9d4ef4379a5/OpportunityDetail?opportunityId=37bcf213-e2be-4f42-9935-303281746ec0) |
 | `2026-11-20` | **Cisco** | AI Researcher II (Intern) - United States | San Francisco California US | [Apply ↗](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Francisco-California-US/AI-Researcher-II--Intern----United-States_2032589) |
 | `2026-11-20` | **Encore** | IT Application Development Intern - Summer 2027 | Schiller Park, IL | [Apply ↗](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=542e34a6-1977-4fcb-a173-6f32705efcb8) |
-| `2026-11-20` | **EP Wealth Advisors** | Data AI Engineer Intern | Austin, TX, Torrance, CA | [Apply ↗](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply) |
 | `2026-11-20` | **GlobalFoundries** | Fab Systems Setup & Routing Intern | Essex Junction, VT | [Apply ↗](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) |
 | `2026-11-20` | **Gorbel** | Front-End Web Developer Co-op | Victor, NY | [Apply ↗](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1) |
 | `2026-11-20` | **Great Southern Wood Preserving** | Engineering Intern - Data Analyst | Abbeville, AL | [Apply ↗](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1) |

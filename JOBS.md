@@ -1,7 +1,7 @@
 # 🎯 Active Internship Openings
 
 > **Auto-updated by GitHub Actions** • Tracks: Product Management (PM) & Software Engineering (SWE)  
-> **Total Live Openings:** 3,716 (PM: 347 | SWE: 3,369) • *Updated: 2027-01-02 00:28 UTC*  
+> **Total Live Openings:** 3,713 (PM: 345 | SWE: 3,368) • *Updated: 2027-01-02 07:29 UTC*  
 > **Sorted Newest First**: All tables below display the most recently posted openings at the top.  
 > Use `Cmd + F` or `Ctrl + F` to search companies, locations, or keywords.
 
@@ -9,8 +9,8 @@
 
 - [📊 Regional Summary Table](#-regional-summary)
 - [🔥 Fresh Drops (Latest 30 Roles)](#-fresh-drops-latest-30-roles)
-- [📋 Product Management Internships (347)](#-product-management-internships)
-- [💻 Software Engineering Internships (3,369)](#-software-engineering-internships)
+- [📋 Product Management Internships (345)](#-product-management-internships)
+- [💻 Software Engineering Internships (3,368)](#-software-engineering-internships)
   - [🇺🇸 United States SWE](#-united-states-swe)
   - [🇨🇦 Canada SWE](#-canada-swe)
   - [🇬🇧 United Kingdom SWE](#-united-kingdom-swe)
@@ -23,14 +23,14 @@
 
 | Region | Flag | PM Internships | SWE Internships | Total Live |
 |:---|:---:|:---:|:---:|:---:|
-| United States | 🇺🇸 | 296 | 2,728 | **3,024** |
+| United States | 🇺🇸 | 294 | 2,727 | **3,021** |
 | Canada | 🇨🇦 | 14 | 237 | **251** |
 | United Kingdom | 🇬🇧 | 13 | 197 | **210** |
 | Asia-Pacific (APAC) | 🌏 | 5 | 112 | **117** |
 | Remote | 🌐 | 1 | 2 | **3** |
 | North America (US/CA) | 🇨🇦/🇺🇸 | 6 | 27 | **33** |
 | Other / Unspecified | 📍 | 12 | 66 | **78** |
-| **Grand Total** | 🚀 | **347** | **3,369** | **3,716** |
+| **Grand Total** | 🚀 | **345** | **3,368** | **3,713** |
 
 ---
 
@@ -40,6 +40,7 @@
 
 | Date Posted | Track | Reg | Company | Title | Location | Direct Link |
 |:---:|:---:|:---:|:---|:---|:---|:---:|
+| `2027-01-02` | `SWE` | 🇺🇸 | **WingSwept** | Full Stack Web Developer Intern | Garner, NC | [Apply ↗](https://wingswept.bamboohr.com/careers/10/) |
 | `2027-01-01` | `SWE` | 🇺🇸 | **Adidas** | AI & Automation Engineering Intern - Software Engineering | Portland, OR | [Apply ↗](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
 | `2027-01-01` | `SWE` | 🇺🇸 | **Asbury Automotive Group** | Software Development Intern | Sandy Springs, GA | [Apply ↗](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) |
 | `2027-01-01` | `PM` | 🇺🇸 | **ASTM International** | Product Management Intern | Remote in USA | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) |
@@ -69,13 +70,12 @@
 | `2026-12-30` | `SWE` | 🇺🇸 | **Idaho National Laboratory** | Embedded Software Engineer Intern | Idaho Falls, ID | [Apply ↗](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) |
 | `2026-12-30` | `SWE` | 🇺🇸 | **Idaho National Laboratory** | Gamma/Neutron Imaging Intern | Idaho Falls, ID | [Apply ↗](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) |
 | `2026-12-30` | `SWE` | 🇺🇸 | **ITI Engineering** | Applied AI Intern | Winter Springs, FL | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1) |
-| `2026-12-30` | `SWE` | 🇺🇸 | **Kinetic Vision** | Engineering Applications Development Co-op | Cincinnati, OH | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1) |
 
 ---
 
 ## 📋 Product Management Internships
 
-*Total PM Openings: 347 (Sorted Newest First)*
+*Total PM Openings: 345 (Sorted Newest First)*
 
 | Date Posted | Region | Company | Title | Location | Direct Link |
 |:---:|:---:|:---|:---|:---|:---:|
@@ -113,7 +113,6 @@
 | `2026-12-23` | 🇺🇸 | **INNIO** | Product Management Intern | Waukesha, WI | [Apply ↗](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
 | `2026-12-23` | 🇺🇸 | **tarte cosmetics** | Product Development Intern | NYC | [Apply ↗](https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply) |
 | `2026-12-21` | 🇺🇸 | **Henry Ford Health** | Product Operations Intern - Government Products | Remote in USA, Troy, MI | [Apply ↗](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
-| `2026-12-21` | 🇺🇸 | **Santander** | Digital Product Management Intern | Boston, MA | [Apply ↗](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
 | `2026-12-21` | 🇺🇸 | **SharkNinja** | Product Development Intern | Needham, MA | [Apply ↗](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
 | `2026-12-18` | 🇺🇸 | **Eulerity** | AI-First Product Manager Intern | New York, New York | [Apply ↗](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) |
 | `2026-12-18` | 🇺🇸 | **OpusClip** | Product Manager Intern | Mountain View | [Apply ↗](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) |
@@ -171,7 +170,6 @@
 | `2026-12-03` | 🇺🇸 | **Honeywell** | Product Management Intern | Richardson, TX | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |
 | `2026-12-03` | 🇺🇸 | **Schneider Electric** | Product & Marketing Intern | Boston, MA, Nashville, TN | [Apply ↗](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
 | `2026-12-03` | 🇺🇸 | **TE Connectivity** | Product Management Intern | Middletown, PA | [Apply ↗](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
-| `2026-12-03` | 🇺🇸 | **WoodmenLife** | Product Owner Intern | Omaha, NE | [Apply ↗](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) |
 | `2026-12-02` | 🇺🇸 | **Philips** | MBA Marketing Intern | San Diego, CA | [Apply ↗](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) |
 | `2026-12-02` | 🇺🇸 | **Staples** | Print & Marketing Services Intern | Framingham, MA | [Apply ↗](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | `2026-12-01` | 🌏 | **Hitachi** | PM Intern | Bac Ninh, Bắc Ninh, Vietnam | [Apply ↗](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/PM-Intern_R0150227) |
@@ -433,10 +431,11 @@
 
 ### 🇺🇸 United States SWE
 
-*Openings: 2,728 (Sorted Newest First)*
+*Openings: 2,727 (Sorted Newest First)*
 
 | Date Posted | Company | Title | Location | Direct Link |
 |:---:|:---|:---|:---|:---:|
+| `2027-01-02` | **WingSwept** | Full Stack Web Developer Intern | Garner, NC | [Apply ↗](https://wingswept.bamboohr.com/careers/10/) |
 | `2027-01-01` | **Adidas** | AI & Automation Engineering Intern - Software Engineering | Portland, OR | [Apply ↗](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
 | `2027-01-01` | **Asbury Automotive Group** | Software Development Intern | Sandy Springs, GA | [Apply ↗](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) |
 | `2027-01-01` | **Stuller** | Design Technologist Intern | Lafayette, LA | [Apply ↗](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
@@ -614,7 +613,6 @@
 | `2026-12-26` | **Miller Industries, LLC** | Design Automation Development Intern | Fenton, MI | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) |
 | `2026-12-26` | **MIT Lincoln Laboratory** | Student-Applied AI Engineer Co-op - Group | Lexington, MA | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) |
 | `2026-12-26` | **MIT Lincoln Laboratory** | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) |
-| `2026-12-26` | **MIT Lincoln Laboratory** | Biomedical Image Processing & Machine Learning Co-op | Lexington, MA | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors) |
 | `2026-12-26` | **MIT Lincoln Laboratory** | Summer Research Program Intern - AI & Machine Learning Researcher, Group | Lexington, MA | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors) |
 | `2026-12-26` | **MIT Lincoln Laboratory** | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43) |
 | `2026-12-26` | **MIT Lincoln Laboratory** | Biomedical Image Processing & Machine Learning Co-op | Lexington, MA | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027) |
@@ -905,7 +903,6 @@
 | `2026-12-17` | **Tesla** | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | [Apply ↗](https://www.tesla.com/careers/search/job/293242) |
 | `2026-12-17` | **Toshiba America Electronic Components** | Firmware Engineer Intern | San Jose, CA | [Apply ↗](https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern) |
 | `2026-12-17` | **Toshiba America Electronic Components** | Servo Engineer Intern | San Jose, CA | [Apply ↗](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |
-| `2026-12-17` | **University of Phoenix** | Data Engineer Intern | Remote in USA | [Apply ↗](https://uop.avature.net/careers/JobDetail/26122) |
 | `2026-12-17` | **WEG** | Application Engineer Intern | Duluth, GA | [Apply ↗](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106) |
 | `2026-12-16` | **Alexion** | Statistical Programming Intern | Boston, MA | [Apply ↗](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
 | `2026-12-16` | **Amazon** | NLP Engineer Intern - Artificial General Intelligence | Boston, MA | [Apply ↗](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
